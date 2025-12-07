@@ -1,0 +1,14 @@
+{
+  "LeakyRNN": {
+    "final_acc": 1.0,
+    "participation_ratio": 4.932001240040132
+  },
+  "DaleRNN": {
+    "final_acc": 1.0,
+    "participation_ratio": 3.858417874647112
+  },
+  "SparseRNN": {
+    "final_acc": 1.0,
+    "participation_ratio": 4.121556617615275
+  }
+}

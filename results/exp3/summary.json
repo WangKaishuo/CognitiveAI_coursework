@@ -1,0 +1,29 @@
+{
+  "results": {
+    "LeakyRNN": {
+      "switch_point": 50,
+      "epochs_to_80pct": 2,
+      "adaptation_auc": 0.9778270967741934,
+      "final_phase1_acc": 1.0,
+      "final_phase2_acc": 1.0
+    },
+    "NeuromodRNN": {
+      "switch_point": 50,
+      "epochs_to_80pct": 1,
+      "adaptation_auc": 0.9780909677419355,
+      "final_phase1_acc": 1.0,
+      "final_phase2_acc": 1.0
+    },
+    "MultiTimescaleNeuromod": {
+      "switch_point": 50,
+      "epochs_to_80pct": 1,
+      "adaptation_auc": 0.9777645161290323,
+      "final_phase1_acc": 1.0,
+      "final_phase2_acc": 1.0
+    }
+  },
+  "rpe_gain_dynamics": {
+    "rpe_at_switch": -0.8049093931913376,
+    "gain_at_switch": 0.7999786118333209
+  }
+}
